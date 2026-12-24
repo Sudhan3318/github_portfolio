@@ -31,12 +31,12 @@
 
 ### About Me
 
-I am a third-year **B.E. Computer Science & Engineering** student at **National Engineering College** (**CGPA: 8.53**), focused on building software that combines **AI/ML, computational intelligence, and clean system architecture** to solve real-world problems.
+I am a third-year **B.E. Computer Science & Engineering** student at **National Engineering College** (**CGPA: 8.53**) who enjoys turning complex ideas into clean, reliable, and user-focused software. My core interests sit at the intersection of **Full-Stack Engineering**, **Applied AI/ML**, and **Computer Systems**, where I focus on writing modular code, designing scalable backends, and building practical applications that solve real-world problems.
 
-- **Currently Exploring:** Full-Stack System Design, Applied LLM Workflows, and Core CS (DSA, OS, DBMS, Networks)
-- **What I Build:** End-to-end web applications, AI validation/analytics tools, and backend services
-- **Achievements:** IIT Bombay FOSSEE Geospatial Mapathon • 3rd Prize Paper Presentation (TCE Madurai) • IEEE Student Member
-- **Open To:** Software Engineering Internships, Hackathon Teams, and Open-Source Collaborations
+- **Engineering Mindset:** I approach development from first principles—combining strong **Data Structures & Algorithms (DSA)** and **OOP** foundations in Java/C++ with modern **React**, **Node.js**, **Spring Boot**, and **Python** ecosystems.
+- **Hackathons & Research:** Active builder and presenter—participated in the **NASA Space Apps Challenge** and **IIT Bombay FOSSEE Geospatial Mapathon**, and won **3rd Prize in Paper Presentation at TCE Madurai** on AI paradigms and system integration.
+- **Currently Exploring:** System Design, Generative AI & LLM pipelines, DBMS internals, and Computer Networks.
+- **Collaboration & Goals:** IEEE Student Member actively seeking **Software Engineering Internships**, **Full-Stack / AI-ML projects**, and **open-source collaborations**.
 
 ---
 
@@ -83,15 +83,16 @@ I am a third-year **B.E. Computer Science & Engineering** student at **National 
 
 ---
 
-### Featured Projects
+### Featured Projects (Pinned)
 
 | Project | Domain | Description | Tech Stack |
 | :--- | :--- | :--- | :--- |
-| [**AI-Powered Fire Safety Insights**](https://github.com/Sudhan3318/AI-Powered-Fire-Safety-Insights-) | AI / Geospatial (NASA Apps) | Fire safety analytics and predictive insights built for the NASA Space Apps Challenge. | `TypeScript` `AI Analytics` |
-| [**AI Startup Validator**](https://github.com/Sudhan3318/AI_STARTUP_VALIDATOR) | Generative AI / ML | Evaluates startup ideas and generates feasibility scores using Hugging Face LLMs and market datasets. | `Python` `Hugging Face` `Streamlit` |
-| [**Municipal Complaint System**](https://github.com/Sudhan3318/MUNICIPAL_COMPLAINT_SYSTEM) | Full-Stack Web | Citizen issue-reporting platform with geo-location pinning, status tracking, and role-based admin controls. | `React` `Node.js` `Express` `MongoDB` |
-| [**Course Management System**](https://github.com/Sudhan3318/course_management_system) | Backend / Full-Stack | Academic course, enrollment, and grading platform designed with layered architecture. | `Java` `Spring Boot` `MySQL` `JavaScript` |
-| [**Multi-Vendor Platform**](https://github.com/Sudhan3318/MULTI_VENDOUR_PLATFORM) | Full-Stack Web | Multi-vendor e-commerce web application supporting vendor storefronts and order flows. | `JavaScript` `Web` |
+| [**AI-Powered Fire Safety Insights**](https://github.com/Sudhan3318/AI-Powered-Fire-Safety-Insights-) | AI / Geospatial (NASA Apps) | Built for the **NASA Space Apps Challenge**; delivers real-time fire risk analytics, spatial insights, and interactive emergency decision support. | `TypeScript` `AI Analytics` |
+| [**AI Startup Validator**](https://github.com/Sudhan3318/AI_STARTUP_VALIDATOR) | Generative AI / ML | Evaluates startup concepts using **Hugging Face LLM pipelines** and **Kaggle market datasets** to generate structured feasibility scores and insights via Streamlit. | `Python` `Hugging Face` `Streamlit` |
+| [**Municipal Complaint System**](https://github.com/Sudhan3318/MUNICIPAL_COMPLAINT_SYSTEM) | Full-Stack Web | End-to-end civic issue reporting platform allowing citizens to pin geo-locations, track resolution status in real time, and manage workflows via role-based admin dashboards. | `React` `Node.js` `Express` `MongoDB` |
+| [**Course Management System**](https://github.com/Sudhan3318/course_management_system) | Backend / Full-Stack | Academic administration platform handling course registrations, student enrollments, faculty assignments, and grading using clean layered architecture. | `Java` `Spring Boot` `MySQL` `JavaScript` |
+| [**Multi-Vendor Platform**](https://github.com/Sudhan3318/MULTI_VENDOUR_PLATFORM) | Full-Stack Web | Scalable multi-vendor e-commerce marketplace supporting independent seller storefronts, product catalogs, and end-to-end order management. | `JavaScript` `Full-Stack Web` |
+| [**Task Manager**](https://github.com/Sudhan3318/Task-Manager) | Web Productivity | Interactive task and workflow management application designed for organizing priorities, tracking progress, and improving daily developer productivity. | `JavaScript` `HTML5` `CSS3` |
 
 ---
 
