@@ -12,7 +12,7 @@
 
 <!-- Social & Portfolio Links -->
 <p align="center">
-  <a href="https://portfolio-icq477q0w-hariharasudhan2.vercel.app/">
+  <a href="https://portfolio-kohl-xi-78.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/hariharasudhan-m-609744323">
