@@ -1,6 +1,6 @@
 <!-- Header Wave Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0ea5e9,100:8b5cf6&height=210&section=header&text=Hariharasudhan%20M&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20Software%20Developer%20%7C%20AI%20%26%20Full-Stack%20Builder&descAlignY=60&descSize=18&animation=fadeIn" alt="Hariharasudhan M Banner" width="100%" />
+  <img src="./assets/header.svg" alt="Hariharasudhan M Banner" width="100%" />
 </p>
 
 <!-- Animated Typing Introduction -->
@@ -87,12 +87,12 @@ I am a third-year **B.E. Computer Science & Engineering** student at **National 
 
 | Project | Domain | Description | Tech Stack |
 | :--- | :--- | :--- | :--- |
-| [**AI-Powered Fire Safety Insights**](https://github.com/Sudhan3318/AI-Powered-Fire-Safety-Insights-) | AI / Geospatial (NASA Apps) | Built for the **NASA Space Apps Challenge**; delivers real-time fire risk analytics, spatial insights, and interactive emergency decision support. | `TypeScript` `AI Analytics` |
 | [**AI Startup Validator**](https://github.com/Sudhan3318/AI_STARTUP_VALIDATOR) | Generative AI / ML | Evaluates startup concepts using **Hugging Face LLM pipelines** and **Kaggle market datasets** to generate structured feasibility scores and insights via Streamlit. | `Python` `Hugging Face` `Streamlit` |
-| [**Municipal Complaint System**](https://github.com/Sudhan3318/MUNICIPAL_COMPLAINT_SYSTEM) | Full-Stack Web | End-to-end civic issue reporting platform allowing citizens to pin geo-locations, track resolution status in real time, and manage workflows via role-based admin dashboards. | `React` `Node.js` `Express` `MongoDB` |
-| [**Course Management System**](https://github.com/Sudhan3318/course_management_system) | Backend / Full-Stack | Academic administration platform handling course registrations, student enrollments, faculty assignments, and grading using clean layered architecture. | `Java` `Spring Boot` `MySQL` `JavaScript` |
-| [**Multi-Vendor Platform**](https://github.com/Sudhan3318/MULTI_VENDOUR_PLATFORM) | Full-Stack Web | Scalable multi-vendor e-commerce marketplace supporting independent seller storefronts, product catalogs, and end-to-end order management. | `JavaScript` `Full-Stack Web` |
-| [**Task Manager**](https://github.com/Sudhan3318/Task-Manager) | Web Productivity | Interactive task and workflow management application designed for organizing priorities, tracking progress, and improving daily developer productivity. | `JavaScript` `HTML5` `CSS3` |
+| [**Course Management System**](https://github.com/Sudhan3318/course_management_system) | Full-Stack / Web | Academic administration platform handling course registrations, student enrollments, faculty assignments, and grading workflows. | `JavaScript` `Java` `Spring Boot` `MySQL` |
+| [**Multi-Vendor Platform**](https://github.com/Sudhan3318/MULTI_VENDOUR_PLATFORM) | Full-Stack Web | Multi-vendor e-commerce marketplace supporting independent seller storefronts, product catalogs, and end-to-end order management. | `JavaScript` `Full-Stack Web` |
+| [**NEC Sports Management**](https://github.com/HariMuthuGanesh/NEC_Sports_Management) | MERN Stack (Team) | Collaborative Sports Management System built for National Engineering College using the MERN stack. | `JavaScript` `MongoDB` `Express` `React` `Node.js` |
+| [**Autonomous Printer**](https://github.com/RamPrasathM-2005/Autonomous-Printer) | Automation (Team) | Collaborative Python-based autonomous printing and workflow automation project. | `Python` `Automation` |
+| [**Payroll Management**](https://github.com/rsamuel1729-png/payroll) | Web Application (Team) | Collaborative JavaScript payroll management application for handling employee salary and compensation workflows. | `JavaScript` `Web` |
 
 ---
 
@@ -115,13 +115,9 @@ I am a third-year **B.E. Computer Science & Engineering** student at **National 
   <img src="https://streak-stats.demolab.com/?user=Sudhan3318&theme=tokyonight&hide_border=true&background=0D1117&stroke=38BDF8&ring=8B5CF6&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sudhan3318&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=38BDF8&line=8B5CF6&point=FFFFFF&area=true" alt="Contribution Graph" width="95%" />
-</p>
-
 ---
 
 <!-- Footer Wave Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,50:0ea5e9,100:0f172a&height=110&section=footer" alt="Footer Wave" width="100%" />
+  <img src="./assets/footer.svg" alt="Footer Wave" width="100%" />
 </p>

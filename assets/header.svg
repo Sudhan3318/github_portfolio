@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" height="220" role="img" aria-label="Hariharasudhan M - Aspiring Software Developer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.25" />
+    </linearGradient>
+  </defs>
+
+  <path d="M0,0 L1200,0 L1200,155 C1020,210 820,115 600,165 C380,215 180,120 0,170 Z" fill="url(#bgGrad)" />
+  <path d="M0,0 L1200,0 L1200,135 C980,185 780,105 560,150 C340,195 160,110 0,150 Z" fill="url(#glowGrad)" />
+
+  <text x="600" y="92" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="0.5">
+    Hariharasudhan M
+  </text>
+  <text x="600" y="130" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" letter-spacing="0.4">
+    Aspiring Software Developer  |  AI &amp; Full-Stack Builder
+  </text>
+</svg>
